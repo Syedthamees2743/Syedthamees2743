@@ -7,7 +7,7 @@ I'm a **Python Full Stack Developer** passionate about building scalable web app
 - 🤖 **AI / ML:** Integrating Hugging Face pre-trained NLP models into backend workflows
 - 🌐 **Portfolio:** [syedthamees.netlify.app](https://syedthamees.netlify.app)
 - 💼 **LinkedIn:** [linkedin.com/in/syedthamees2743](https://linkedin.com/in/syedthamees2743)
-- 📫 **Reach me at:** syedthamees2743@gmail.com *(update if needed)*
+- 📫 **Reach me at:** syedthamees2743@gmail.com
 
 ---
 
