@@ -95,7 +95,7 @@
 
 | Project | Key Features & Architecture | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🎫 Smart IT Helpdesk Ticket System** | AI-powered full-stack helpdesk platform with **JWT RBAC**, automated **SLA tracking**, **PDF reporting**, and **Hugging Face NLP** ticket classification. | `Django` `DRF` `React.js` `PostgreSQL` `Hugging Face` | [GitHub](https://github.com/Syedthamees2743) |
+| **🎫 Smart IT Helpdesk Ticket System** | AI-powered full-stack helpdesk platform with **JWT RBAC**, automated **SLA tracking**, **PDF reporting**, and **Hugging Face NLP** ticket classification. | `Django` `DRF` `React.js` `PostgreSQL` `Hugging Face` | [Live](https://smart-it-helpdesk-ticket-management.vercel.app/employee) • [Code](https://github.com/Syedthamees2743) |
 | **🌐 Personal Developer Portfolio** | Responsive developer portfolio showcasing full-stack projects, technical architecture, and live deployments. | `HTML5` `CSS3` `JavaScript` `Netlify` | [Live](https://syedthamees.netlify.app) • [Code](https://github.com/Syedthamees2743/SyedThameesPortfolio) |
 | **🌦️ Weather Tracker** | Real-time weather forecasting web app delivering dynamic location-based metrics and clean responsive UI updates. | `JavaScript` `REST API` `CSS3` | [Code](https://github.com/Syedthamees2743/weather-tracker) |
 | **🍔 Foodie-Zone** | Interactive food ordering and restaurant showcase web interface with modern responsive styling. | `HTML5` `CSS3` | [Code](https://github.com/Syedthamees2743/Foodie-Zone) |
