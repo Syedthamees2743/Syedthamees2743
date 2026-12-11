@@ -28,7 +28,7 @@
 
 <table>
   <tr>
-    <td valign="top" width="63%">
+    <td valign="top" width="60%">
       <p>I am a <b>Python Full Stack Developer</b> focused on designing and building scalable, production-ready web applications, secure RESTful APIs, and intelligent AI-powered workflows.</p>
       <ul>
         <li>🔭 <b>Currently working on:</b> End-to-end full-stack systems featuring <b>JWT Authentication</b>, <b>Role-Based Access Control (RBAC)</b>, and <b>NLP automation</b></li>
@@ -39,9 +39,10 @@
         <li>📫 <b>Reach me at:</b> <a href="mailto:thameessyed2743@gmail.com">thameessyed2743@gmail.com</a></li>
       </ul>
     </td>
-    <td width="3%"></td>
-    <td valign="middle" align="center" width="34%">
+    <td valign="middle" align="center" width="40%">
       <img src="./Coding%20gif.webp" alt="Developer Coding Animation" width="100%" />
+      <br/><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=320&height=30&lines=Status%3A+Open+to+Work+%F0%9F%9A%80;Stack%3A+Django+%2B+React+%2B+NLP;Building+Scalable+Web+Apps" alt="Status Ticker" />
     </td>
   </tr>
 </table>
